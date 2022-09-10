@@ -1,9 +1,9 @@
 # Table of Contents
 1. [My Topic Title](#Title-of-my-document)
-2. [My topic subtitle](##Subtitle)
+2. [My topic subtitle](#Sub-title)
 
 # Title of my document
-## Subtitle
+## Sub-title
 Here is my documentation.
 
 | column 1 | column 2 | column 3 | column 4 |
