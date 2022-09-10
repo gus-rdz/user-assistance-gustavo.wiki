@@ -9,3 +9,6 @@ Here is my documentation.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text | 
+
+
+![This is my UT picture](https://github.com/gus-rdz/user-assistance-gustavo/blob/main/ut-profile-pic.jpg)
